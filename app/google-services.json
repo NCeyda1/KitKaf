@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "326115642772",
+    "project_id": "kitkaf",
+    "storage_bucket": "kitkaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326115642772:android:1a63ae53863d9c881f9381",
+        "android_client_info": {
+          "package_name": "com.nceyda1.kitkaf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA77bty8jV7yLgLS9tBKtfxvb40GZMYAN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ekranların renkleri ui/theme/Color.kt de buradakiler sadece pencere teması için -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- uygulama açılırken bir an görünen renk Color.kt deki krem ve koyu arka planla aynı -->
+    <color name="pencere_zemini">#FFFAF8F5</color>
+    <color name="pencere_zemini_koyu">#FF1A1110</color>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- telefon koyu moddayken bu dosya kullanılıyor açılırken bembeyaz parlamasın diye zemin koyu kahve -->
+    <style name="Theme.KitKaf" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pencere_zemini_koyu</item>
+    </style>
+</resources>
